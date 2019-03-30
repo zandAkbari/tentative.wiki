@@ -4,7 +4,7 @@ time to implement  requirements are in below:
 
 requirement 3 : 6 hours
 
-requirement 6 : 30 minutes
+requirement 6 : 30 minute
 
 requirement 7 and requirement 9 : 2 hours
 
