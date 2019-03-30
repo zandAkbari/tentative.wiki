@@ -1,4 +1,4 @@
-I spent 7hourse on learning and 6 hours on coding and 30 minutes for testing. I finished requirements 1 and  2 and 4.
+I spent 7 hourse on learning and 6 hours on coding and 30 minutes for testing. I finished requirements 1 and  2 and 4.
 
 in below it will take to implement those features:
 
